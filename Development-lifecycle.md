@@ -8,7 +8,7 @@ Eerst ben ik goed gaan lezen wat de opdracht was. De opdracht luidt als volgt: O
 
 # Ontwerpen
 
-Bij deze leertaak heb ik het 'schetsen' een beetje overgeslagen. Dit komt omdat ik al een site had die voldoet aan de eisen van de styleguide van de OBA. De OBA heeft 4 standaard kleuren die ze gebruiken. Deze kleuren zijn zwart, grijs, wit en rood. Wat wel nog een dingetje was, was dat bij mijn eerste ontwerp ik een zwart site had gemaakt: 
+Bij deze leertaak was het schetsen belangrijk. De OBA heeft 4 standaard kleuren die ze gebruiken. Deze kleuren zijn zwart, grijs, wit en rood. Door het schetsen, kon ik mijn ideeën realiseren. Wat wel nog een dingetje was, was dat bij mijn eerste ontwerp ik een zwart site had gemaakt: 
 
 ![](https://user-images.githubusercontent.com/112861488/195575756-5310b87e-48af-4225-bc97-4d1079bde1b9.jpg)
 
